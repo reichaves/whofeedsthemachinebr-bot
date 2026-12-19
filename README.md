@@ -6,7 +6,7 @@ Se você encontrou `WhoFeedsTheMachineBR` nos registros do seu site, este é o r
 
 ## O que é
 
-A pesquisa *Who Feeds the Machine?* mede como os veículos jornalísticos brasileiros recusam, ou não, a coleta de conteúdo por robôs de empresas de IA. É conduzida por Reinaldo Chaves no CTRL+J Research Hub. A lista de veículos vem do Atlas da Notícia (Projor).
+A pesquisa *Who Feeds the Machine?* mede como os veículos jornalísticos brasileiros recusam, ou não, a coleta de conteúdo por robôs de empresas de IA. É conduzida por Reinaldo Chaves no [CTRL+J Research Hub 2026–2027](https://www.ctrl-j.info/news/research-hub-launch), programa da aliança CTRL+J sobre jornalismo e IA. A lista de veículos vem do Atlas da Notícia (Projor).
 
 O robô **não coleta reportagens nem treina modelos de IA**. Ele lê só os sinais que o próprio site publica para robôs.
 
@@ -51,7 +51,7 @@ If you found `WhoFeedsTheMachineBR` in your site's logs, it is the crawler of a 
 
 ### What it is
 
-The *Who Feeds the Machine?* project measures how Brazilian news outlets refuse, or allow, collection by AI companies' crawlers. It is led by Reinaldo Chaves at the CTRL+J Research Hub. The outlet list comes from the Atlas da Notícia (Projor).
+The *Who Feeds the Machine?* project measures how Brazilian news outlets refuse, or allow, collection by AI companies' crawlers. It is led by Reinaldo Chaves at the [CTRL+J Research Hub 2026–2027](https://www.ctrl-j.info/news/research-hub-launch), a programme of the CTRL+J alliance on journalism and AI. The outlet list comes from the Atlas da Notícia (Projor).
 
 The crawler **does not collect articles and does not train AI models**. It reads only the signals a site publishes for robots.
 
